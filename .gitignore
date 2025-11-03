@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Flask
+instance/
+.webassets-cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+._*
+
+# Test outputs
+*_annotated.jpg
+*_annotated.png
+test_results/
+
+# Logs
+*.log
+
+# Models (큰 파일)
+# models/*.pt  # 주석 처리: best_2.pt는 포함
+
+# Temporary files
+*.tmp
+*.bak
